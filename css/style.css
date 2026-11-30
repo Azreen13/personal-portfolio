@@ -202,11 +202,11 @@ main {
 
 .profile-img {
   width: 280px;
-  height: 280px;
-  object-fit: cover;
-  border-radius: 50%;
-  border: 6px solid #e6f6f4;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  height: auto;
+  display: block;
+  border-radius: 0;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
 .highlights-section {
