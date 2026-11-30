@@ -252,31 +252,20 @@
       color: #169888;
     }
 
-    /* Kesan Soft Teal Glow di belakang Gambar Profil */
+    /* Gambar Profil Bentuk Biasa */
     .hero-image-wrapper {
-      position: relative;
       display: flex;
       justify-content: center;
       align-items: center;
     }
 
-    .hero-image-wrapper::before {
-      content: "";
-      position: absolute;
-      width: 310px;
-      height: 310px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(22, 152, 136, 0.22) 0%, rgba(22, 152, 136, 0) 70%);
-      z-index: -1;
-    }
-
     .profile-img {
       width: 280px;
-      height: 280px;
-      object-fit: cover;
-      border-radius: 50%;
-      border: 6px solid #e6f6f4;
-      box-shadow: 0 12px 30px rgba(15, 41, 66, 0.12);
+      height: auto;
+      display: block;
+      border-radius: 0;
+      border: none;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     }
 
     /* Bar Info Ringkas di Bahagian Bawah Hero */
@@ -617,7 +606,7 @@
           <span id="typingText">Industrial Electronics &amp; Automation Undergraduate</span>
         </h2>
         <p class="hero-bio">
-          Industrial Electronics and Automation undergraduate at Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA) with a Diploma in Electronic Technology and hands-on production floor experience. Practical, dependable, and comfortable working directly with machinery and troubleshooting technical issues alongside a team.
+          Industrial Electronics Automation undergraduate at Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA) with a Diploma in Electronic Technology and hands-on production floor experience. Practical, dependable, and comfortable working directly with machinery and troubleshooting technical issues alongside a team.
         </p>
 
         <!-- Lencana Fokus Utama (Skill Pills) -->
